@@ -1,0 +1,24 @@
+{
+  "name": "summative-lab-trivia-game",
+  "version": "1.0.0",
+  "description": "",
+  "main": "trivia.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenmills-gh/summative-lab-trivia-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kenmills-gh/summative-lab-trivia-game/issues"
+  },
+  "homepage": "https://github.com/kenmills-gh/summative-lab-trivia-game#readme",
+  "dependencies": {
+    "@inquirer/prompts": "^8.5.2"
+  }
+}
